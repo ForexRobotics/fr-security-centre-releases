@@ -23,6 +23,8 @@ GitHub の公開の issue には書かないでください。修正が出る前
 - 考えられる影響
 - 公開の予定や、名前を載せてよいか
 
+攻撃コードの例（PoC）などのファイルは、パスワード付きの圧縮ファイルにして、パスワードは別のメールで送ってください。メールサーバが添付を検査するため、暗号化していないファイルは取り除かれることがあります。
+
 ### 受けたあとの流れ
 
 1. **3 営業日以内**に、受け取ったことをお知らせします。
@@ -62,6 +64,8 @@ Where possible, include:
 - what happens and how to reproduce it
 - the likely impact
 - any disclosure plans, and whether you would like to be credited
+
+If you send proof-of-concept code or other files, please put them in a password-protected archive and send the password in a separate message. Our mail server scans attachments and may remove unencrypted samples.
 
 ### What happens next
 
