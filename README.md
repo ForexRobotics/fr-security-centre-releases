@@ -13,6 +13,8 @@
 > **Status：** 1.0 の前のプレリリース（0.x）です。正式版の前に、画面や設定が変わることがあります。
 > Pre-1.0 preview release. Screens and settings may still change before 1.0.
 
+[![FR Security Centre — security dashboard](docs/screenshots/dashboard-en.png)](#screenshots)
+
 This repository holds the **installers, update packages and release notes** of FR Security Centre (binaries only). The application itself is a commercial product of Forex Robotics Co., Ltd.; the server-side agent [kevward](https://github.com/ForexRobotics/kevward) is open source (AGPL-3.0).
 
 ---
@@ -30,6 +32,16 @@ This repository holds the **installers, update packages and release notes** of F
 - **ファイアウォールと fail2ban の状態**：ブロックリストが空になった、BAN が効いていない、といった状態を、レポートを開かなくても一覧のバッジで気づけます。
 - **PQC（ポスト量子暗号）への対応状況**：[PQC Compass](https://pypi.org/project/pqc-compass/) の結果を全台分まとめ、量子計算機に弱い暗号と期限のある問題（証明書の期限、Chrome の P-256 CA の扱いなど）を並べます。
 - **日本語・英語**（ドイツ語は一部）
+
+### 画面
+
+画面はすべて見本のデータ（example.jp のホスト名・説明用の IP アドレス）です。
+
+| セキュリティダッシュボード（攻撃元の地球儀） | kevward のホスト一覧とレポート |
+|---|---|
+| [![セキュリティダッシュボード](docs/screenshots/dashboard-ja.png)](docs/screenshots/dashboard-ja.png) | [![kevward のホスト一覧](docs/screenshots/kevward-hosts-ja.png)](docs/screenshots/kevward-hosts-ja.png) |
+| **全台のポリシー（署名付き）** | **PQC 対応状況** |
+| [![全台のポリシー](docs/screenshots/policy-ja.png)](docs/screenshots/policy-ja.png) | [![PQC 対応状況](docs/screenshots/pqc-ja.png)](docs/screenshots/pqc-ja.png) |
 
 ### 安全への考え方
 
@@ -71,6 +83,16 @@ FR Security Centre collects the daily reports of [kevward](https://github.com/Fo
 - **Firewall and fail2ban status** badges, so an empty blocklist or a jail that never bans is visible at a glance.
 - **Post-quantum readiness**: [PQC Compass](https://pypi.org/project/pqc-compass/) results for the whole fleet, with deadlines (certificate expiry, Chrome's handling of P-256 CAs).
 - **Japanese and English** (German partly).
+
+### Screenshots
+
+All screens show sample data (example.jp host names, documentation IP ranges).
+
+| Security dashboard (Defense Globe) | kevward host list and report |
+|---|---|
+| [![Security dashboard](docs/screenshots/dashboard-en.png)](docs/screenshots/dashboard-en.png) | [![kevward host list](docs/screenshots/kevward-hosts-en.png)](docs/screenshots/kevward-hosts-en.png) |
+| **Signed fleet policy** | **Post-quantum readiness** |
+| [![Signed fleet policy](docs/screenshots/policy-en.png)](docs/screenshots/policy-en.png) | [![PQC readiness](docs/screenshots/pqc-en.png)](docs/screenshots/pqc-en.png) |
 
 ### Security model
 
