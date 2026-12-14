@@ -14,6 +14,8 @@ FR Security Centre の脆弱性を見つけたら、次のアドレスにメー�
 
 **security@forexrobotics.jp**
 
+**件名の先頭に `[VULN]` を付けてください**（日本語なら `【脆弱性報告】` でもかまいません）。迷惑メールが多いため、この印が無いメールには受領の返信をせず、まとめて後から確認します。
+
 GitHub の公開の issue には書かないでください。修正が出る前に、悪用される恐れがあります。
 
 報告には、わかる範囲で次のことを書いてください。
@@ -55,6 +57,8 @@ GitHub の公開の issue には書かないでください。修正が出る前
 If you find a vulnerability in FR Security Centre, please email:
 
 **security@forexrobotics.jp**
+
+**Please start the subject line with `[VULN]`.** Because of spam, messages without this tag get no automatic acknowledgement and are only reviewed in batches later.
 
 Please do not open a public GitHub issue; the vulnerability could be exploited before a fix is available.
 
